@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.2.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/Users/Shared/riemann-at-home/lean",
+  "build_id": "155a5cfe832e00f4",
+  "machine": {
+    "os": "Darwin 23.1.0",
+    "arch": "arm64",
+    "cpu": "Apple M3 Pro",
+    "cores": 12
+  },
+  "started": "2026-11-28T11:56:37Z",
+  "recorded": "2026-11-29T02:27:39Z",
+  "busy_seconds": 52262,
+  "modules_compiled": 10106,
+  "bitmap_b64": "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",
+  "olean_digest": "c41ae7f920a52b5ecaa3417920e52febd2e0cc350b12d6a38c98a5937ae0a368",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}
